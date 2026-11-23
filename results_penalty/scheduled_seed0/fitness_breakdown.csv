@@ -1,0 +1,15 @@
+metric,value
+aep_gwh,630.6285710439755
+electrical_loss_gwh,5.674595514501784
+net_aep_gwh,624.9539755294737
+cable_km,60.676867719004996
+installation_cost,18203060.3157015
+installation_penalty_gwh,7.2812241262806
+spacing_violations,0
+spacing_shortfall,0.0
+spacing_penalty_gwh,0.0
+setback_violations,0
+setback_penalty_gwh,0.0
+habitat_score,0.0
+habitat_penalty_gwh,0.0
+fitness_gwh,617.6727514031932
